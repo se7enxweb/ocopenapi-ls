@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="ocopenapi-ls">
+    <metadata>
+        <name>ocopenapi-ls</name>
+        <version>1.7.7</version>
+        <status>community</status>
+        <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/ocopenapi-ls</info_url>
+    </metadata>
+</extension>
